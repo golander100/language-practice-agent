@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinguaAI — Voice Language Coach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Setup Screen ─────────────────────────────────────── -->
+  <div id="setup-screen" class="screen active">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">🌍</div>
+        <h1>LinguaAI</h1>
+        <p>Your AI-powered voice language coach</p>
+      </div>
+
+      <div class="form-group">
+        <label>I want to practice</label>
+        <div class="language-grid">
+          <button class="lang-btn" data-lang="Spanish">🇪🇸 Spanish</button>
+          <button class="lang-btn" data-lang="French">🇫🇷 French</button>
+          <button class="lang-btn" data-lang="German">🇩🇪 German</button>
+          <button class="lang-btn" data-lang="Japanese">🇯🇵 Japanese</button>
+          <button class="lang-btn" data-lang="Italian">🇮🇹 Italian</button>
+          <button class="lang-btn" data-lang="Portuguese">🇧🇷 Portuguese</button>
+          <button class="lang-btn" data-lang="Mandarin Chinese">🇨🇳 Mandarin</button>
+          <button class="lang-btn" data-lang="Arabic">🇸🇦 Arabic</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>My level</label>
+        <div class="level-grid">
+          <button class="level-btn" data-level="Beginner">🌱 Beginner</button>
+          <button class="level-btn" data-level="Intermediate">🚀 Intermediate</button>
+        </div>
+      </div>
+
+      <button id="start-btn" class="start-btn" disabled>Start Practicing →</button>
+    </div>
+  </div>
+
+  <!-- ── Chat Screen ──────────────────────────────────────── -->
+  <div id="chat-screen" class="screen">
+    <div class="chat-header">
+      <button id="back-btn">← Back</button>
+      <div class="chat-badges">
+        <span id="header-lang" class="badge badge-lang">Spanish</span>
+        <span id="header-level" class="badge badge-level">Beginner</span>
+      </div>
+      <button id="clear-btn">New Chat</button>
+    </div>
+
+    <div id="chat-messages" class="chat-messages">
+      <div class="message-row">
+        <span class="avatar">🤖</span>
+        <div class="bubble ai-bubble" id="welcome-msg">
+          Welcome! Choose a language to get started.
+        </div>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <div id="transcript-preview" class="transcript-preview hidden"></div>
+      <div class="input-row">
+        <input id="text-input" type="text" placeholder="Type or press 🎤 to speak…" autocomplete="off" />
+        <button id="send-btn" class="btn-send">Send</button>
+        <button id="mic-btn" class="btn-mic" title="Click to record">🎤</button>
+      </div>
+      <div id="status-bar" class="status-bar">Ready — type a message or press 🎤 to speak</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

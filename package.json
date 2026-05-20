@@ -1,0 +1,19 @@
+{
+  "name": "language-practice-agent",
+  "version": "1.0.0",
+  "description": "AI voice language learning agent — GPT-4o conversation + Whisper STT + OpenAI TTS",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["ai", "language-learning", "voice", "gpt-4o", "whisper", "tts", "openai"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.52.0"
+  }
+}
